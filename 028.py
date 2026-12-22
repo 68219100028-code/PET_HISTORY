@@ -24,8 +24,7 @@ st.divider()
 #แสดงราคาค่ารักษา
 st.subheader("ข้อมูลสัตว์")
 
-cursor.execute("SELECT COUNT(*) FROM pets")
-total = cursor.fetchone()[0]
+
 
 col1, col2, col3, col4, col5= st.columns(5)
 with col1:
