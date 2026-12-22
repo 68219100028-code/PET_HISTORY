@@ -91,7 +91,7 @@ if st.button("ยืนยันการรักษา"):
     st.subheader("สรุปข้อมูลการรักษา")
 
     st.write("ชื่อสัตว์เลี้ยง:",name)
-    st.write("ประเภทสัตว์:",animalt)
+    st.write("ประเภทสัตว์:",animal)
     st.write("ชื่อเจ้าของ:",owner)
     st.write("รายการรักษา:",treatment)
     st.write("จำนวนครั้ง:",quantity,"ครั้ง")
