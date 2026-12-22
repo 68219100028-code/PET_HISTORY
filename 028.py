@@ -44,7 +44,7 @@ with col4:
   st.info("ทำแผล")
   st.write("250 บาท")
 
-  with col5:
+with col5:
   st.info("ตรวจเลือด")
   st.write("500 บาท")
 
